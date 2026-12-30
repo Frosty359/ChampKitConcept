@@ -28,7 +28,8 @@ A top-down champion prototype built in Unreal Engine, inspired by League of Lege
 - **Target dummy.** Takes damage through Unreal's `AnyDamage` event, shows a floating health bar, and resets when it reaches zero.
 - **Hit feedback.** The target flashes red, the projectile spawns a Niagara particle burst on impact, and the camera shakes on dashes and hits. One shake asset is reused at different scales.
 
-![HUD and health bar](docs/images/hud.png)
+![HUD](docs/images/hud.png)
+![Blueprint Example](docs/images/BlueprintExample.png)
 
 ## Running the project
 
